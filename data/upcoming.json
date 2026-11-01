@@ -25,8 +25,8 @@
     "venue": "The Pavilion, Careys Lane, Cork City",
     "talks": [
       {
-        "title": "TALK 1: TBC",
-        "description": ""
+        "title": "TALK 1: Yippee Ki Yay: Cowboy Incident Response with Local LLMs by Mark O'Sullivan",
+        "description": "Armed with a few basic tools, a confident local model and some very questionable conclusions, can Roy spot the compromise and still make it to the office Christmas party? Local LLMs offer security teams control over where their data goes, support for offline investigation and an alternative to token costs. But local inference brings its own constraints, finite memory, context limits and hardware bottlenecks. And, like their frontier counterparts, local models can sound entirely convincing while inventing facts. Through a worked PCAP investigation, we’ll try different approaches to collecting evidence, testing competing explanations and identifying a possible compromise. We’ll examine what the model gets right, what it misses and what it confidently makes up. Some topics covered: \\- Running models local\\, quantisation\\, context windows\\, memory requirements\\, inference speed and trade\\-offs compared with frontier models\\. \\- A hands on PCAP investigation moving from raw network data and manual prompting to bounded agents and structured evidence\\. \\(A live demo using an LLM what could go wrong\\!\\) \\- LLMs in incident response: where they help\\, where they mislead\\, and why a plausible narrative is not the same as a supported conclusion\\."
       },
       {
         "title": "TALK 2: TBC",
